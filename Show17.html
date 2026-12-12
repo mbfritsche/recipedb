@@ -36,10 +36,17 @@ h1 { margin-bottom: .25rem; }
 <main>
 
 <!-- PART ONE -->
+<audio id="part1player" controls preload="metadata">
+    <source src="Palindrome1.mp3" type="audio/mpeg">
+</audio>
+
 <div class="listen">
 <h2>Part 1</h2>
 
-<audio controls preload="metadata" style="width:100%"; max-width=800px;>
+<audio id="part1player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
 	<source src="https://d35g3ok8hxzejt.cloudfront.net/Show17-1.mp3" type="audio/mpeg">
 	Your browser does not support the audio element.
 </audio>
@@ -149,11 +156,18 @@ h1 { margin-bottom: .25rem; }
 	</div>
 </div>
 	
-<!-- PART TWO -->
+<!-- PART ONE -->
+<audio id="part2player" controls preload="metadata">
+    <source src="Palindrome2.mp3" type="audio/mpeg">
+</audio>
+
 <div class="listen">
 <h2>Part 2</h2>
 
-<audio controls preload="metadata" style="width:100%"; max-width=800px;>
+<audio id="part1player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
 	<source src="https://d35g3ok8hxzejt.cloudfront.net/Show17-2.mp3" type="audio/mpeg">
 	Your browser does not support the audio element.
 </audio>
@@ -188,7 +202,12 @@ h1 { margin-bottom: .25rem; }
 	<div class="track">
 		<div class="number">5</div>
 		<div class="artist">Tuxedomoon</div>
-		<div class="title">Time to Lose (Live)</div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part2player',913); return false;">
+				Time to Lose (Live)
+    		</a>
+		</div>
 		<div class="notes">15:13</div>
 	</div>
 	<div class="track">
