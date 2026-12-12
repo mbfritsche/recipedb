@@ -40,7 +40,10 @@ h1 { margin-bottom: .25rem; }
 <div class="listen">
 <h2>Part 1</h2>
 
-<audio controls preload="metadata" style="width:100%"; max-width=800px;>
+<audio id="part1player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
 	<source src="https://d35g3ok8hxzejt.cloudfront.net/Show54-1.mp3" type="audio/mpeg">
 	Your browser does not support the audio element.
 </audio>
@@ -234,7 +237,10 @@ h1 { margin-bottom: .25rem; }
 <div class="listen">
 <h2>Part 2</h2>
 
-<audio controls preload="metadata" style="width:100%"; max-width=800px;>
+<audio id="part2player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
 	<source src="https://d35g3ok8hxzejt.cloudfront.net/Show54-2.mp3" type="audio/mpeg">
 	Your browser does not support the audio element.
 </audio>
@@ -426,5 +432,26 @@ h1 { margin-bottom: .25rem; }
 </main>
 
 <p class="back"><a href="TheMidnightShift.html">Back to The Midnight Shift</a></p>
+
+<script>
+function jumpTo(playerId, seconds) {
+    const player = document.getElementById(playerId);
+    player.currentTime = seconds;
+    player.play();
+}
+</script>
+
+<!-- 
+commands for direct access - time expressed in seconds, so (minutes * 60) + seconds
+
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part2player',913); return false;">
+				Time to Lose (Live)
+    		</a>
+		</div>
+		<div class="notes">15:13</div>
+-->
+	
 </body>
 </html>
