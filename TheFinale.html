@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="windows-1252">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Finale</title>
 <style>
@@ -40,7 +40,16 @@ h1 { margin-bottom: .25rem; }
 
 <!-- PART ONE -->
 <div class="listen">
-	<a href="https://d35g3ok8hxzejt.cloudfront.net/TheFinale1.mp3" target="_blank">Part 1</a> 
+<h2>Part 1</h2>
+
+<audio id="part1player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
+	<source src="https://d35g3ok8hxzejt.cloudfront.net/TheFinale1.mp3" type="audio/mpeg">
+	Your browser does not support the audio element.
+</audio>
+
 </div>
   
 <div class="playlist">
@@ -144,7 +153,16 @@ h1 { margin-bottom: .25rem; }
 
 <!-- PART TWO -->
 <div class="listen">
-	<a href="https://d35g3ok8hxzejt.cloudfront.net/TheFinale2.mp3" target="_blank">Part 2</a> 
+<h2>Part 2</h2>
+
+<audio id="part2player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
+	<source src="https://d35g3ok8hxzejt.cloudfront.net/TheFinale2.mp3" type="audio/mpeg">
+	Your browser does not support the audio element.
+</audio>
+
 </div>
   
 <div class="playlist">
@@ -185,7 +203,7 @@ h1 { margin-bottom: .25rem; }
 	</div>
 	<div class="track">
 		<div class="number">7</div>
-		<div class="artist">Hüsker Dü</div>
+		<div class="artist">H&uuml;sker D&uuml;</div>
 		<div class="title">Something I Learned Today</div>
 		<div class="notes"></div>
 	</div>
@@ -209,20 +227,46 @@ h1 { margin-bottom: .25rem; }
 	<div class="track">
 		<div class="number">11</div>
 		<div class="artist">Talking Heads</div>
-		<div class="title">This Must Be the Place (Na&iumlve Melody)</div>
-		<div class="notes"></div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part2player',2168); return false;">
+				This Must Be the Place (Na&iumlve Melody)
+    		</a>
+		</div>
+		<div class="notes">36:08</div>
+	</div>
+	<div class="track">
+		<div class="number"></div>
+		<div class="artist">[Host Commentary]</div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part2player',2463); return false;">
+				Previous Tracks + Up Next
+    		</a>
+		</div>
+		<div class="notes">41:03</div>
 	</div>
 	<div class="track">
 		<div class="number">12</div>
 		<div class="artist">John Coltrane &amp; Johnny Hartman</div>
-		<div class="title">Lush Life</div>
-		<div class="notes"></div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part2player',2489); return false;">
+				Lush Life
+    		</a>
+		</div>
+		<div class="notes">41:29</div>
 	</div>
 	<div class="track">
 		<div class="number">13</div>
 		<div class="artist">Leonard Bernstein</div>
-		<div class="title">Rhapsody in Blue</div>
-		<div class="notes"></div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part2player',2821); return false;">
+				Rhapsody in Blue
+    		</a>
+		</div>
+		<div class="notes">47:01</div>
 	</div>
 	<div class="track">
 		<div class="number">14</div>
@@ -246,5 +290,14 @@ h1 { margin-bottom: .25rem; }
 </main>
 
 <p class="back"><a href="../TheMidnightShift.html">Back to The Midnight Shift</a></p>
+
+<script>
+function jumpTo(playerId, seconds) {
+    const player = document.getElementById(playerId);
+    player.currentTime = seconds;
+    player.play();
+}
+</script>
+
 </body>
 </html>
