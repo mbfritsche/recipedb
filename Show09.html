@@ -40,7 +40,10 @@ h1 { margin-bottom: .25rem; }
 <div class="listen">
 <h2>Part 1</h2>
 
-<audio controls preload="metadata" style="width:100%"; max-width=800px;>
+<audio id="part1player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
 	<source src="https://d35g3ok8hxzejt.cloudfront.net/Show09-1.mp3" type="audio/mpeg">
 	Your browser does not support the audio element.
 </audio>
@@ -57,8 +60,13 @@ h1 { margin-bottom: .25rem; }
 	<div class="track">
 		<div class="number">2</div>
 		<div class="artist">Thelonious Monk</div>
-		<div class="title">Off Minor</div>
-		<div class="notes"></div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part1player',317); return false;">
+				Off Minor
+    		</a>
+		</div>
+		<div class="notes">5:17</div>
 	</div>
 	<div class="track">
 		<div class="number">3</div>
@@ -69,8 +77,13 @@ h1 { margin-bottom: .25rem; }
 	<div class="track">
 		<div class="number">4</div>
 		<div class="artist">Glenn Gould</div>
-		<div class="title">Keyboard Concerto #7 in G Minor</div>
-		<div class="notes">First movement</div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part1player',650); return false;">
+				Keyboard Concerto #7 in G Minor
+    		</a>
+		</div>
+		<div class="notes">First movement (10:50)</div>
 	</div>
 	<div class="track">
 		<div class="number">5</div>
@@ -105,8 +118,13 @@ h1 { margin-bottom: .25rem; }
 	<div class="track">
 		<div class="number">10</div>
 		<div class="artist">The Dave Brubeck Quartet</div>
-		<div class="title">Unsquare Dance</div>
-		<div class="notes"></div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part1player',1671); return false;">
+				Unsquare Dance
+    		</a>
+		</div>
+		<div class="notes">27:51</div>
 	</div>
 	<div class="track">
 		<div class="number">11</div>
@@ -120,7 +138,10 @@ h1 { margin-bottom: .25rem; }
 <div class="listen">
 <h2>Part 2</h2>
 
-<audio controls preload="metadata" style="width:100%"; max-width=800px;>
+<audio id="part2player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
 	<source src="https://d35g3ok8hxzejt.cloudfront.net/Show09-2.mp3" type="audio/mpeg">
 	Your browser does not support the audio element.
 </audio>
@@ -167,7 +188,7 @@ h1 { margin-bottom: .25rem; }
 	<div class="track">
 		<div class="number">7</div>
 		<div class="artist">John Coltrane</div>
-		<div class="title"Theme for Ernie></div>
+		<div class="title">Theme for Ernie></div>
 		<div class="notes"></div>
 	</div>
 </div>
@@ -176,7 +197,10 @@ h1 { margin-bottom: .25rem; }
 <div class="listen">
 <h2>Part 3</h2>
 
-<audio controls preload="metadata" style="width:100%"; max-width=800px;>
+<audio id="part3player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
 	<source src="https://d35g3ok8hxzejt.cloudfront.net/Show09-3.mp3" type="audio/mpeg">
 	Your browser does not support the audio element.
 </audio>
@@ -242,5 +266,14 @@ h1 { margin-bottom: .25rem; }
 </main>
 
 <p class="back"><a href="TheMidnightShift.html">Back to The Midnight Shift</a></p>
+
+<script>
+function jumpTo(playerId, seconds) {
+    const player = document.getElementById(playerId);
+    player.currentTime = seconds;
+    player.play();
+}
+</script>
+
 </body>
 </html>
