@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Show 10</title>
+<title>Show 10 (All Blues)</title>
 <style>
 body { max-width: 920px; margin: 2rem auto; padding: 0 1rem; font-family: Arial, Helvetica, sans-serif; color: #111; }
 a { color: #0645ad; }
@@ -39,7 +39,10 @@ h1 { margin-bottom: .25rem; }
 <div class="listen">
 <h2>Part 1</h2>
 
-<audio controls preload="metadata" style="width:100%"; max-width=800px;>
+<audio id="part1player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
 	<source src="https://d35g3ok8hxzejt.cloudfront.net/Show10-1.mp3" type="audio/mpeg">
 	Your browser does not support the audio element.
 </audio>
@@ -56,28 +59,52 @@ h1 { margin-bottom: .25rem; }
 	<div class="track">
 		<div class="number">2</div>
 		<div class="artist">Miles Davis</div>
-		<div class="title">All Blues</div>
-		<div class="notes">Recorded: 1959</div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part2player',335); return false;">
+				All Blues
+    		</a>
+		</div>
+		<div class="notes">Recorded: 1959 (5:35)</div>
+	</div>
+	<div class="track">
+		<div class="number"></div>
+		<div class="artist">Host Commentary</div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part2player',1028); return false;">
+			Previous Tracks + Next Up
+    		</a>
+		</div>
+		<div class="notes">17:08</div>
 	</div>
 	<div class="track">
 		<div class="number">3</div>
 		<div class="artist">Georges Antheil</div>
-		<div class="title">Ballet Mecanique</div>
-		<div class="notes">Recorded: 1989</div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part2player',1093); return false;">
+				Ballet M&eacute;canique
+    		</a>
+		</div>
+		<div class="notes">Maurice Peress, Conductor - Recorded: 1989 (18:13)</div>
 	</div>
 	<div class="track">
 		<div class="number">4</div>
 		<div class="artist">Keith Jarrett</div>
-		<div class="title">The K&oumlln Concert, Part II</div>
+		<div class="title">The K&ouml;ln Concert, Part II</div>
 		<div class="notes">Recorded: 1975</div>
 	</div>
 </div>
 
-<!-- PART ONE -->
+<!-- PART TWO -->
 <div class="listen">
-<h2>Part 1</h2>
+<h2>Part 2</h2>
 
-<audio controls preload="metadata" style="width:100%"; max-width=800px;>
+<audio id="part2player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
 	<source src="https://d35g3ok8hxzejt.cloudfront.net/Show10-2.mp3" type="audio/mpeg">
 	Your browser does not support the audio element.
 </audio>
@@ -94,8 +121,13 @@ h1 { margin-bottom: .25rem; }
 	<div class="track">
 		<div class="number">2</div>
 		<div class="artist">Duke Ellington</div>
-		<div class="title">Liberian Suite</div>
-		<div class="notes">Recorded: 1949</div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part2player',913); return false;">
+				Liberian Suite
+    		</a>
+		</div>
+		<div class="notes">Recorded: 1949 (15:13)</div>
 	</div>
 	<div class="track">
 		<div class="number">3</div>
@@ -107,5 +139,14 @@ h1 { margin-bottom: .25rem; }
 	
 </main>
 <p class="back"><a href="TheMidnightShift.html">Back to The Midnight Shift</a></p>
+
+<script>
+function jumpTo(playerId, seconds) {
+    const player = document.getElementById(playerId);
+    player.currentTime = seconds;
+    player.play();
+}
+</script>
+
 </body>
 </html>
