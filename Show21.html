@@ -38,7 +38,10 @@ h1 { margin-bottom: .25rem; }
 <div class="listen">
 <h2>Part 1</h2>
 
-<audio controls preload="metadata" style="width:100%"; max-width=800px;>
+<audio id="part1player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
 	<source src="https://d35g3ok8hxzejt.cloudfront.net/Show21-1.mp3" type="audio/mpeg">
 	Your browser does not support the audio element.
 </audio>
@@ -56,19 +59,35 @@ h1 { margin-bottom: .25rem; }
 		<div class="number">2</div>
 		<div class="artist">Galaxie 500</div>
 		<div class="title">Victory Garden</div>
-		<div class="notes"></div>
+		<div class="notes">A Red Crayola cover</div>
 	</div>
 	<div class="track">
 		<div class="number">3</div>
 		<div class="artist">The Residents</div>
-		<div class="title">Loser ? Weed</div>
+		<div class="title">Loser &cong; Weed</div>
 		<div class="notes"></div>
 	</div>
 	<div class="track">
 		<div class="number">4</div>
 		<div class="artist">UT Longhorn Band</div>
-		<div class="title">Texas Fight</div>
-		<div class="notes"></div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part1player',635); return false;">
+				Texas Fight
+    		</a>
+		</div>
+		<div class="notes">(10:35)</div>
+	</div>
+	<div class="track">
+		<div class="number"></div>
+		<div class="artist">Host Commentary</div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part1player',699); return false;">
+				Texas Fight
+    		</a>
+		</div>
+		<div class="notes">(11:39)</div>
 	</div>
 	<div class="track">
 		<div class="number">5</div>
@@ -171,7 +190,10 @@ h1 { margin-bottom: .25rem; }
 <div class="listen">
 <h2>Part 2</h2>
 
-<audio controls preload="metadata" style="width:100%"; max-width=800px;>
+<audio id="part2player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
 	<source src="https://d35g3ok8hxzejt.cloudfront.net/Show21-2.mp3" type="audio/mpeg">
 	Your browser does not support the audio element.
 </audio>
@@ -183,13 +205,18 @@ h1 { margin-bottom: .25rem; }
 		<div class="number">1</div>
 		<div class="artist">Pope Leo XIII</div>
 		<div class="title">Ave Maria</div>
-		<div class="notes"></div>
+		<div class="notes">Recorded: 1903</div>
 	</div>
 	<div class="track">
 		<div class="number">2</div>
 		<div class="artist">Claude Debussy</div>
-		<div class="title">String Quartet in G minor</div>
-		<div class="notes"></div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part1player',57); return false;">
+				String Quartet in G minor
+    		</a>
+		</div>
+		<div class="notes">(00:57)</div>
 	</div>
 	<div class="track">
 		<div class="number">3</div>
@@ -207,5 +234,14 @@ h1 { margin-bottom: .25rem; }
 	
 </main>
 <p class="back"><a href="TheMidnightShift.html">Back to The Midnight Shift</a></p>
+
+<script>
+function jumpTo(playerId, seconds) {
+    const player = document.getElementById(playerId);
+    player.currentTime = seconds;
+    player.play();
+}
+</script>
+
 </body>
 </html>
