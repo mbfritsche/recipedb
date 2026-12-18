@@ -38,8 +38,15 @@ h1 { margin-bottom: .25rem; }
 
 <!-- PART ONE -->
 <div class="listen">
-	<a href="https://d35g3ok8hxzejt.cloudfront.net/Show44-1.mp3" target="_blank">Part 1</a> 
-</div>
+<h2>Part 1</h2>
+
+<audio id="part1player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
+	<source src="https://d35g3ok8hxzejt.cloudfront.net/Show44-1.mp3" type="audio/mpeg">
+	Your browser does not support the audio element.
+</audio>
 
 <div class="playlist">
 	<div class="track">
@@ -141,8 +148,15 @@ h1 { margin-bottom: .25rem; }
 	
 <!-- PART TWO -->
 <div class="listen">
-	<a href="https://d35g3ok8hxzejt.cloudfront.net/Show44-2.mp3" target="_blank">Part 2</a> 
-</div>
+<h2>Part 2</h2>
+
+<audio id="part2player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width=800px";>
+	<source src="https://d35g3ok8hxzejt.cloudfront.net/Show44-2.mp3" type="audio/mpeg">
+	Your browser does not support the audio element.
+</audio>
 
 <div class="playlist">
 	<div class="track">
@@ -227,5 +241,14 @@ h1 { margin-bottom: .25rem; }
 </main>
 
 <p class="back"><a href="TheMidnightShift.html">Back to The Midnight Shift</a></p>
+
+<script>
+function jumpTo(playerId, seconds) {
+    const player = document.getElementById(playerId);
+    player.currentTime = seconds;
+    player.play();
+}
+</script>
+
 </body>
 </html>
