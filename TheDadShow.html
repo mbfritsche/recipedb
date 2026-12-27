@@ -38,7 +38,10 @@ h1 { margin-bottom: .25rem; }
 <div class="listen">
 <h2>Part 1</h2>
 
-<audio controls preload="metadata" style="width:100%"; max-width=800px;>
+<audio id="part1player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width:800px";>
 	<source src="https://d35g3ok8hxzejt.cloudfront.net/Dad1.mp3" type="audio/mpeg">
 	Your browser does not support the audio element.
 </audio>
@@ -67,8 +70,13 @@ h1 { margin-bottom: .25rem; }
 	<div class="track">
 		<div class="number">4</div>
 		<div class="artist">The Vince Guaraldi Trio</div>
-		<div class="title">Christmas Time Is Here</div>
-		<div class="notes"></div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part1player',1); return false;">
+				Christmas Time Is Here
+    		</a>
+		</div>
+		<div class="notes">(00:00)</div>
 	</div>
 	<div class="track">
 		<div class="number">5</div>
@@ -91,8 +99,13 @@ h1 { margin-bottom: .25rem; }
 	<div class="track">
 		<div class="number">8</div>
 		<div class="artist">Glenn Gould</div>
-		<div class="title">Goldberg Variation #23</div>
-		<div class="notes"></div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part1player',1); return false;">
+				Goldberg Variation #23
+    		</a>
+		</div>
+		<div class="notes">(00:00)</div>
 	</div>
 	<div class="track">
 		<div class="number">9</div>
@@ -173,8 +186,13 @@ h1 { margin-bottom: .25rem; }
 	<div class="track">
 		<div class="number">22</div>
 		<div class="artist">&Eacute;dith Piaf</div>
-		<div class="title">La Goulante du Pauvre Jean</div>
-		<div class="notes"></div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part1player',1); return false;">
+				La Goulante du Pauvre Jean
+    		</a>
+		</div>
+		<div class="notes">(00:00)</div>
 	</div>
 </div>
 	
@@ -182,7 +200,10 @@ h1 { margin-bottom: .25rem; }
 <div class="listen">
 <h2>Part 2</h2>
 
-<audio controls preload="metadata" style="width:100%"; max-width=800px;>
+<audio id="part2player" 
+	controls 
+	preload="metadata" 
+	style="width:100%; max-width:800px";>
 	<source src="https://d35g3ok8hxzejt.cloudfront.net/Dad2.mp3" type="audio/mpeg">
 	Your browser does not support the audio element.
 </audio>
@@ -211,14 +232,24 @@ h1 { margin-bottom: .25rem; }
 	<div class="track">
 		<div class="number">4</div>
 		<div class="artist">Al Green</div>
-		<div class="title">Let&#x27;s Stay Together</div>
-		<div class="notes"></div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part2player',1); return false;">
+				Let's Stay Together
+    		</a>
+		</div>
+		<div class="notes">(00:00)</div>
 	</div>
 	<div class="track">
 		<div class="number">5</div>
 		<div class="artist">Peter Gabriel</div>
-		<div class="title">No Self Control</div>
-		<div class="notes">Performed, not translated, in German</div>
+		<div class="title">
+			<a href="#"
+     			onclick="jumpTo('part2player',1); return false;">
+				No Self Control
+    		</a>
+		</div>
+		<div class="notes">Performed, not translated, in German (00:00)</div>
 	</div>
 	<div class="track">
 		<div class="number">6</div>
@@ -242,5 +273,14 @@ h1 { margin-bottom: .25rem; }
 </main>
 
 <p class="back"><a href="TheMidnightShift.html">Back to The Midnight Shift</a></p>
+
+<script>
+function jumpTo(playerId, seconds) {
+    const player = document.getElementById(playerId);
+    player.currentTime = seconds;
+    player.play();
+}
+</script>
+
 </body>
 </html>
